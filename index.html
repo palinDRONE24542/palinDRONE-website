@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<!--
+  ===================================================================
+  HOME PAGE  -  palinDRONE, FTC Team 24542
+  ===================================================================
+
+  WELCOME! You are looking at the code for our home page.
+
+  This grey block is a NOTE for humans. The computer skips notes,
+  so you can read them safely. Notes are called "comments."
+
+  THE TWO MOST USEFUL THINGS TO KNOW
+  ----------------------------------
+  1. Words you see on the website live between angle brackets,
+     like this:    <p>This sentence shows up on the page.</p>
+     The <p> means "paragraph". Change the words, keep the tags.
+
+  2. Yellow highlighted text on the website is a PLACEHOLDER.
+     It needs to be replaced with real information.
+     In the code it looks like this:
+         <span class="fill-in">Put real words here</span>
+     Replace the words, then delete  <span class="fill-in">  and  </span>.
+
+  Full instructions are in README.md, including one warning worth
+  reading before you write a note of your own (see "Quick fixes").
+  ===================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The text shown in the browser tab. -->
+  <title>palinDRONE - FTC Team 24542</title>
+  <meta name="claude:search" content="Website for palinDRONE, FIRST Tech Challenge robotics team 24542. It has team pages plus The Beginner's Companion, a seven-part guide for rookie FTC teams covering brainstorming, prototyping, coding, portfolios, meeting goals, awards, sustainability, budgeting and what to expect at a competition. Navy and cornflower blue, with a linked table of contents.">
+
+  <!-- A one-sentence summary that shows up in Google search results. -->
+  <meta name="description" content="FTC Team 24542 palinDRONE. Home of The Beginner's Companion, a free guide for rookie FIRST Tech Challenge teams.">
+
+  <!-- The little logo that shows in the browser tab. -->
+  <link rel="icon" href="images/palindrone-logo.png">
+
+  <!-- Connects this page to our style sheet, which sets the colors. -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Loads our font from Google. If this line is removed, the site
+       still works, it just uses a plain backup font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ===================================================================
+     THE MENU BAR
+     ===================================================================
+     IMPORTANT: this same menu is copied into every page of the site.
+     If you add or rename a page, you must update the menu in EVERY
+     HTML file, or some pages will have the wrong menu.
+     README.md shows an easy way to do this with Find and Replace.
+
+     The word  class="current"  marks the page you are on right now.
+     =================================================================== -->
+<header class="site-header">
+  <div class="wrap">
+
+    <a class="brand" href="index.html">
+      <img src="images/palindrone-logo.png" alt="palinDRONE team logo">
+      <span>palinDRONE 24542</span>
+    </a>
+
+    <nav>
+      <ul class="nav">
+        <li><a class="current" href="index.html">Home</a></li>
+        <li><a href="about.html">About the Team</a></li>
+        <li><a href="robot.html">Our Robot</a></li>
+        <li><a href="guide/index.html">The Beginner's Companion</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- ===================================================================
+     THE BIG WELCOME AREA
+     =================================================================== -->
+<div class="hero">
+  <div class="wrap hero-inner">
+
+    <div class="hero-logo">
+      <img src="images/palindrone-logo.png" alt="palinDRONE team logo: stone gears and wrenches around a blue bone shape">
+    </div>
+
+    <div class="hero-text">
+      <h1>palinDRONE</h1>
+      <p class="tagline">FIRST Tech Challenge Team 24542</p>
+
+      <p>We build robots, and we write down what we learn so the next
+         rookie team does not have to start from zero.</p>
+
+      <a class="btn" href="guide/index.html">Read The Beginner's Companion</a>
+      <a class="btn btn-outline" href="about.html">Meet the team</a>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ===================================================================
+     WHAT IS THE BEGINNER'S COMPANION
+     =================================================================== -->
+<div class="section">
+  <div class="wrap">
+
+    <h2>The Beginner's Companion</h2>
+
+    <p>Your first season of FIRST Tech Challenge moves fast. There is a
+       game manual, a robot to build, code to write, a portfolio to put
+       together, and a competition at the end of it. Nobody tells you
+       what any of that actually feels like.</p>
+
+    <p>So our team wrote it down. The Beginner's Companion is the guide
+       we wish we had on day one. It is free, and any rookie team is
+       welcome to use it.</p>
+
+    <!-- These boxes link to each part of the guide. -->
+    <div class="card-grid">
+
+      <div class="card">
+        <h3><a href="guide/how-tos.html">How To's</a></h3>
+        <p>Where to start, how to brainstorm, how to prototype, how to
+           begin coding, and how to start your portfolio.</p>
+      </div>
+
+      <div class="card">
+        <h3><a href="guide/meeting-goals.html">Meeting Goals and Pacing</a></h3>
+        <p>Short-term goals, season goals, deadlines, and why meeting
+           notes are worth the effort.</p>
+      </div>
+
+      <div class="card">
+        <h3><a href="guide/awards.html">Awards</a></h3>
+        <p>Every award you can win, and what the judges are looking for
+           in each one.</p>
+      </div>
+
+      <div class="card">
+        <h3><a href="guide/sustainability.html">Sustainability</a></h3>
+        <p>What sustainability means for a team, how to show it to
+           judges, and how to go after the Sustain award.</p>
+      </div>
+
+      <div class="card">
+        <h3><a href="guide/budgeting.html">Budgeting</a></h3>
+        <p>How to prototype without spending money, and how to make your
+           season budget last.</p>
+      </div>
+
+      <div class="card">
+        <h3><a href="guide/what-to-expect.html">What to Expect</a></h3>
+        <p>Robot carts, your first competition, and what really happens
+           in a judging interview.</p>
+      </div>
+
+    </div>
+
+    <p style="margin-top:32px;">
+      <a class="btn" href="guide/index.html">Open the full guide</a>
+    </p>
+
+  </div>
+</div>
+
+
+<!-- ===================================================================
+     A QUICK LOOK AT THE TEAM
+     =================================================================== -->
+<div class="section tinted">
+  <div class="wrap">
+
+    <h2>Who we are</h2>
+
+    <!-- FILL THIS IN: replace the yellow text with real information
+         about the team. -->
+    <p><span class="fill-in">palinDRONE is a FIRST Tech Challenge team
+       from (write your school or organization here) in (write your city
+       and state here). We started in (write the year here) and we have
+       (write how many) students on the team.</span></p>
+
+    <p><span class="fill-in">Write one or two sentences here about what
+       your team is proud of. This could be an award, a robot you loved
+       building, or something you do for your community.</span></p>
+
+    <!-- ===== PHOTO SPOT =====
+         TO ADD A REAL PHOTO HERE:
+         1. Put your photo file inside the "images" folder.
+         2. Delete the whole <div class="photo-slot"> ... </div> block below.
+         3. Paste these two lines where it used to be, and change the
+            file name and the description:
+
+            <img class="photo" src="images/team-photo.jpg" alt="Say what the photo shows">
+            <p class="caption">A short sentence about the photo.</p>
+    -->
+    <div class="photo-slot">
+      Photo spot: the whole team
+      <span>A group photo works well here. Try to make it wide rather than tall.</span>
+    </div>
+
+    <p><a class="btn btn-outline" href="about.html">More about the team</a></p>
+
+  </div>
+</div>
+
+
+<!-- ===================================================================
+     THE FOOTER AT THE BOTTOM
+     ===================================================================
+     Like the menu, this footer is copied into every page.
+     =================================================================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>palinDRONE &mdash; FIRST Tech Challenge Team 24542</strong></p>
+    <p>Email us at <a href="mailto:palindrone24542@gmail.com">palindrone24542@gmail.com</a></p>
+    <p class="small">
+      FIRST and FIRST Tech Challenge are trademarks of For Inspiration and
+      Recognition of Science and Technology (FIRST). This site is run by a
+      student team and is not endorsed by FIRST.
+    </p>
+
+    <!-- The "Edit this page" link. It lets anyone change the words on
+         their own screen only; it cannot change the real website.
+         Delete this one paragraph if you would rather visitors did not
+         see it. Edit mode will still work by adding #edit to the web
+         address. See js/edit-mode.js for the full explanation. -->
+    <p class="small"><a class="edit-link" href="#edit">Edit this page</a></p>
+  </div>
+</footer>
+
+
+<!-- ===================================================================
+     EDIT MODE (optional)
+     ===================================================================
+     Lets you change the words by clicking on them instead of editing
+     code. Add  #edit  to the end of this page's web address to turn
+     it on. Visitors never see it.
+     Full explanation is at the top of js/edit-mode.js.
+     Delete this line and that file to remove the feature.
+     =================================================================== -->
+<script src="js/edit-mode.js"></script>
+
+</body>
+</html>
