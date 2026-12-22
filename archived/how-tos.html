@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<!--
+  ===================================================================
+  THE BEGINNER'S COMPANION  -  SECTION 1: HOW TO'S
+  ===================================================================
+  The words on this page are copied exactly from the original
+  Beginner's Companion document written by our team. Please do not
+  reword them without asking the team first.
+
+  Adding photos IS safe. Look for the dashed photo spots below.
+  ===================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How To's - The Beginner's Companion</title>
+  <meta name="claude:search" content="Website for palinDRONE, FIRST Tech Challenge robotics team 24542. It has team pages plus The Beginner's Companion, a seven-part guide for rookie FTC teams covering brainstorming, prototyping, coding, portfolios, meeting goals, awards, sustainability, budgeting and what to expect at a competition. Navy and cornflower blue, with a linked table of contents.">
+  <meta name="description" content="How to start your FTC season, brainstorm strategy, prototype, begin coding, and start your engineering portfolio.">
+  <link rel="icon" href="../images/palindrone-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ===== MENU BAR (same on every page) ===== -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../images/palindrone-logo.png" alt="palinDRONE team logo">
+      <span>palinDRONE 24542</span>
+    </a>
+    <nav>
+      <ul class="nav">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About the Team</a></li>
+        <li><a href="../robot.html">Our Robot</a></li>
+        <li><a class="current" href="index.html">The Beginner's Companion</a></li>
+        <li><a href="../sponsors.html">Sponsors</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<div class="wrap guide-layout">
+
+  <!-- ===================================================================
+       THE TABLE OF CONTENTS DOWN THE LEFT SIDE
+       ===================================================================
+       This same list is on every guide page. The word class="current"
+       marks the page you are reading now.
+       If you add a new guide page, add it to this list on EVERY page.
+       =================================================================== -->
+  <aside class="toc">
+    <h2>The Beginner's Companion</h2>
+    <ol>
+      <li><a class="current" href="how-tos.html">How To's</a></li>
+      <li><a href="meeting-goals.html">Meeting Goals / Pacing</a></li>
+      <li><a href="awards.html">Awards</a></li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+      <li><a href="budgeting.html">Budgeting</a></li>
+      <li><a href="what-to-expect.html">What to expect</a></li>
+      <li><a href="resources.html">Extra Resources</a></li>
+    </ol>
+    <p style="margin-top:16px;"><a href="index.html">Full table of contents</a></p>
+  </aside>
+
+
+  <!-- ===================================================================
+       THE READING MATERIAL
+       ===================================================================
+       Each <section> below has an id="..." name. That name is what the
+       table of contents links jump to. If you change an id, you must
+       also change the link that points to it, or the link will break.
+       =================================================================== -->
+  <main class="guide-body">
+
+    <h1>How To's</h1>
+
+
+    <!-- ----------------------------------------------------------- -->
+    <section id="start">
+
+      <h2>How to Start and Brainstorming Strategies:</h2>
+      <p class="byline">Written by Rose Brown</p>
+
+      <p>First, assess the game. Read the manual and watch the launch
+         video (like 100 times) until you understand how to score points
+         and how you can get penalties. I would also recommend that you
+         know the difference between leaderboard points and ranking
+         points. Ranking points are points you earn by meeting certain
+         objectives defined by the game each season. For example,
+         automated movements, winning a match, or meeting game specific
+         goals These ranking points accumulate during competition day.
+         Ranking points also determine alliance captains. Leader board
+         points are points earned in a single match to determine the
+         winner, but they do not carry over to the next match. Make sure
+         to pay attention to what the violations and penalties are so
+         you don't lose points.</p>
+
+      <!-- ===== PHOTO SPOT =====
+           TO ADD A REAL PHOTO HERE:
+           1. Put your photo file inside the "images" folder.
+           2. Delete the whole <div class="photo-slot"> ... </div> block below.
+           3. Paste these two lines in its place. Note the ../ at the
+              start of the file name, because this page is inside the
+              "guide" folder:
+
+              <img class="photo" src="../images/brainstorming.jpg" alt="Say what the photo shows">
+              <p class="caption">A short sentence about the photo.</p>
+      -->
+      <div class="photo-slot">
+        Photo spot: the team brainstorming
+        <span>A whiteboard covered in strategy notes works well here.</span>
+      </div>
+
+      <p>Start thinking through strategies of what your robot needs to
+         play the game, like what kind of intake is needed, and what
+         attachments your robot needs to score. Other things your robot
+         might need are ways to store or transport game pieces within
+         your robot, but this depends on what the nature of the game is.
+         One of the best ways to learn is to watch videos from past
+         seasons. Check out youtube channels and guides linked on the
+         <a href="resources.html">extra resource page</a>. Remember that
+         you may not be able to create a robot that can accomplish every
+         way to score, so create a list of your top priorities to focus
+         on first. You can add on lower priority elements if time
+         allows, but you don't want to go into competition with a robot
+         that cannot complete basic tasks.</p>
+
+      <p>The game has 3 parts. The first part of the match is called
+         autonomous, or Auto. The robot uses the downloaded code the
+         team has pre-written. Players also pre-program a button of
+         their choice on the controller to activate the autonomous
+         sequence. The players press the button to start the autonomous
+         sequence and back up behind the line until the first 30 seconds
+         are done. During this time, the robot functions autonomously to
+         play the game. Then, players are able to pick up the
+         controllers and start manually controlling the robot to score
+         points and complete game objectives. This part of the game is
+         called Tele-op and lasts for 2 minutes. Endgame is the final
+         portion of the game and traditionally lasts for 30 seconds of
+         Tele-op. During this time, teams try to score their final
+         points and attempt to end the game with their robot in a
+         specified position. Endgame changes year to year and sometimes
+         doesn't happen.</p>
+
+    </section>
+
+
+    <!-- ----------------------------------------------------------- -->
+    <section id="prototype">
+
+      <h2>How to Prototype</h2>
+      <p class="byline">Written by: Rose Brown</p>
+
+      <p>Prototyping is the process of testing, failing and re-testing
+         until you find a final design that works well for you and your
+         team. The main strategy is to think of ideas, sketch them out,
+         create an initial design, and iterate. Start building and make
+         your ideas come to life! Ideal prototyping materials are things
+         that are cheap and readily available! Some examples can be:
+         cardboard, scrap materials like polycarbonate, metal, plastic,
+         LOTS of tape, and even 3D printing can be used. Power drills
+         can simulate motors. Wood is cheap, easy to work with, light
+         weight, and easy to get.</p>
+
+      <!-- ===== PHOTO SPOT =====
+           Follow the same three steps as the photo spot further up this page. -->
+      <div class="photo-slot">
+        Photo spot: a cardboard prototype
+        <span>An early, messy prototype. The rougher it looks, the better it shows the process.</span>
+      </div>
+
+      <p>Once you get a design, test it! Track the results, make any
+         needed adjustments, and re-test it! Make sure you document your
+         testing and results so you can make informed, evidence-based
+         decisions.</p>
+
+      <p>*Of note, robot starter kits are available for purchase on some
+         supply websites, like
+         <a href="https://www.andymark.com" target="_blank" rel="noopener">Andymark.com</a>,
+         each season of FTC to give an easy jump start to teams.</p>
+
+    </section>
+
+
+    <!-- ----------------------------------------------------------- -->
+    <section id="coding">
+
+      <h2>How to get started coding</h2>
+      <p class="byline">Written by: Miles Sette</p>
+
+      <h3>Learning Coding:</h3>
+
+      <p>FIRST Robotics has a simulation program called FTC Sim to help
+         teach block and Java style coding. It is an integrated and
+         interactive guide with a 3D version of the game and robot. It
+         has a preloaded tele-op code and the coder can create their own
+         autonomous code. Go to
+         <a href="https://ftcsim.org" target="_blank" rel="noopener">FTC Sim</a>
+         on any browser tab and go to the FTC intro. Start with the
+         "line" simulation while reading the instructions of the
+         director. Once finished with all of the tutorials, test with the
+         real robot.</p>
+
+      <h3>Applying Coding:</h3>
+
+      <p>Using what you learned from FTC Sim, go to Rev Robotics Coding
+         App and start building block code for your actual robot.</p>
+
+      <!-- ===== PHOTO SPOT ===== -->
+      <div class="photo-slot">
+        Photo spot: a screenshot of block code
+        <span>A screenshot of FTC Sim or the Rev Robotics app would fit well here.</span>
+      </div>
+
+    </section>
+
+
+    <!-- ----------------------------------------------------------- -->
+    <section id="portfolio">
+
+      <h2>How to start the portfolio</h2>
+      <p class="byline">Written by: Gwen Swanson</p>
+
+      <!-- ===================================================================
+           NOTE FOR THE WEBSITE EDITORS  (this note does not show on the site)
+           ===================================================================
+           The paragraph below is copied exactly from the original guide.
+           It names a teammate and explains how to get a shared account
+           password. That made sense inside a private team document, but
+           this website is public and anyone can read it.
+
+           Talk to your coach about whether to reword this paragraph
+           before you publish the site. Replacing it with something like
+           "ask your team's portfolio lead for access to the team Canva
+           account" keeps the meaning without naming anyone.
+           =================================================================== -->
+      <p>Start by going to the PalineDRONE canva account (If you don't
+         have access to it, just ask Emily for the account email and
+         password.) Then, find the portfolio that's labeled "prototype
+         template." If you can, copy and paste that template, and add
+         the photos to where they need to be, and add text where there's
+         text boxes as information about the robot and your season.</p>
+
+      <!-- ===== PHOTO SPOT ===== -->
+      <div class="photo-slot">
+        Photo spot: a portfolio page
+        <span>One page from your engineering portfolio shows new teams what they are aiming for.</span>
+      </div>
+
+    </section>
+
+
+    <!-- ===== LINKS TO THE NEXT SECTION ===== -->
+    <div class="guide-footer-nav">
+      <a class="btn" href="meeting-goals.html">Next: Meeting Goals / Pacing</a>
+      <a class="btn btn-outline" href="index.html">Table of contents</a>
+    </div>
+
+  </main>
+
+</div>
+
+
+<!-- ===== FOOTER (same on every page) ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>palinDRONE &mdash; FIRST Tech Challenge Team 24542</strong></p>
+    <p>Email us at <a href="mailto:palindrone24542@gmail.com">palindrone24542@gmail.com</a></p>
+    <p class="small">
+      FIRST and FIRST Tech Challenge are trademarks of For Inspiration and
+      Recognition of Science and Technology (FIRST). This site is run by a
+      student team and is not endorsed by FIRST.
+    </p>
+
+    <!-- The "Edit this page" link. It lets anyone change the words on
+         their own screen only; it cannot change the real website.
+         Delete this one paragraph if you would rather visitors did not
+         see it. Edit mode will still work by adding #edit to the web
+         address. See js/edit-mode.js for the full explanation. -->
+    <p class="small"><a class="edit-link" href="#edit">Edit this page</a></p>
+  </div>
+</footer>
+
+
+<!-- ===================================================================
+     EDIT MODE (optional)
+     ===================================================================
+     Lets you change the words by clicking on them instead of editing
+     code. Add  #edit  to the end of this page's web address to turn
+     it on. Visitors never see it.
+     Full explanation is at the top of js/edit-mode.js.
+     Delete this line and that file to remove the feature.
+     =================================================================== -->
+<script src="../js/edit-mode.js"></script>
+
+</body>
+</html>
